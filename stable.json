@@ -65,10 +65,10 @@
     },
     "shevronpatriot-update-center": {
       "stable": {
-        "version": "1.0.0",
+        "version": "1.0.1",
         "date": "2026-12-01",
-        "url": "https://github.com/ypoturaev-collab/shevronpatriot-site/blob/84f660251e6727cbe9dd98290aec219ee27a13c2/dist/shevronpatriot-update-center-1.0.0.zip",
-        "sha256": "fb4acecbbffcb496c0956c99e6f9ad899690a700decddd72e19430779c24b9b7",
+        "url": "https://github.com/ypoturaev-collab/shevronpatriot-site/blob/5357e4e6b75e66a7e10c57514e4c6e3cb76f900b/dist/shevronpatriot-update-center-1.0.1.zip",
+        "sha256": "8fdde147b758728509eff1275e9fd146da4d1b6b7cb9a0551abcd149b37961c2",
         "critical": false,
         "requires": {
           "wordpress": "6.5",
